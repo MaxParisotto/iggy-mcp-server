@@ -17,7 +17,7 @@
     "inspector": "npx @modelcontextprotocol/inspector build/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.10.1"
+    "@modelcontextprotocol/sdk": "1.25.1"
   },
   "devDependencies": {
     "@types/node": "^20.11.24",
